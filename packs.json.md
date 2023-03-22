@@ -6,8 +6,8 @@ The `packs.json` file is where all of your data for packs and tags are.
 
 | Variable | Type | Description |
 |----------|-------------|---------|
-| tags | Array<Tag> | Tags used by games |
-| packs | Array<Pack> | Packs available |
+| tags | Array\<Tag\> | Tags used by games |
+| packs | Array\<Pack\> | Packs available |
 
 ## Tag
 
