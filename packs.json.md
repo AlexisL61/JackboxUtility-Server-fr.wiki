@@ -27,6 +27,7 @@ The `packs.json` file is where all of your data for packs and tags are.
 | description | String | Description of the pack |
 | icon | String | Icon of the pack in the app (it should be a ico, png, jpg... file) |
 | background | String | Background of the pack in the app (it should be a png, jpg... file) |
+| loader | [Loader](#loader)| Loader for this pack |
 | patchs | Array\<[PackPatch](#packpatch)\> | Patchs available for this pack |
 | executables | Object:{windows:String, mac: String, linux:String} | Executables name for this pack |
 | games | Array\<[Game](#game)\> | Games available in this pack |
@@ -39,6 +40,7 @@ The `packs.json` file is where all of your data for packs and tags are.
 | name | String | Name of the game |
 | background | String | Background of the pack in the app (it should be a png, jpg... file) |
 | path | String | Location of the game in the pack |
+| loader | [Loader](#loader)| Loader for this game |
 | patchs | Array\<[GamePatch](#gamepatch)\> | Patchs available for this game |
 | game_info | [GameInfo](#gameinfo) | Informations about this game |
 
@@ -56,3 +58,24 @@ The `packs.json` file is where all of your data for packs and tags are.
 | images | Array<String> | Images for this game |
 | tags | Array<String> | A list of tags (id of the tags) |
 
+## GamePatch
+
+| Variable | Type | Description |
+|----------|-------------|---------|
+| id | String | Id of the patch (it should be unique) |
+| name | String | Name of the patch |
+| small_description | String | Small description for this game |
+| description | String | Description for the game |
+| authors | String | Authors of this patch |
+| version | String | Version number for this patch |
+| patch_path | String | Path of the patch on the server (in zip format) |
+| patch_type | Object : {game_text:boolean, game_assets:boolean, game_subtitles:boolean, website:boolean, audios:boolean} | Patch's type |
+
+## Loader
+
+The loader is a zip containing files for the FastLauncher feature on the app
+
+| Variable | Type | Description |
+|----------|-------------|---------|
+| path | String | Path of the zip on the server |
+| version | String | Version of the zip on the server |
