@@ -27,9 +27,9 @@ The `packs.json` file is where all of your data for packs and tags are.
 | description | String | Description of the pack |
 | icon | String | Icon of the pack in the app (it should be a ico, png, jpg... file) |
 | background | String | Background of the pack in the app (it should be a png, jpg... file) |
-| patchs | Array\<(PackPatch)[#packpatch]\> | Patchs available for this pack |
+| patchs | Array\<[PackPatch](#packpatch)\> | Patchs available for this pack |
 | executables | Object:{windows:String, mac: String, linux:String} | Executables name for this pack |
-| games | Array\<(Game)[#game]\> | Games available in this pack |
+| games | Array\<[Game](#game)\> | Games available in this pack |
 
 ## Game
 
@@ -39,8 +39,8 @@ The `packs.json` file is where all of your data for packs and tags are.
 | name | String | Name of the game |
 | background | String | Background of the pack in the app (it should be a png, jpg... file) |
 | path | String | Location of the game in the pack |
-| patchs | Array\<(GamePatch)[#gamepatch]\> | Patchs available for this game |
-| game_info | (GameInfo)[#gameinfo] | Informations about this game |
+| patchs | Array\<[GamePatch](#gamepatch)\> | Patchs available for this game |
+| game_info | [GameInfo](#gameinfo) | Informations about this game |
 
 ## GameInfo
 
@@ -54,4 +54,5 @@ The `packs.json` file is where all of your data for packs and tags are.
 | small_description | String | Small description of the game |
 | description | String | Description of the game |
 | images | Array<String> | Images for this game |
-| tags | Array<String> | A list of tags (id of s
+| tags | Array<String> | A list of tags (id of the tags) |
+
